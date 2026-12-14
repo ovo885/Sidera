@@ -1,0 +1,5 @@
+{
+  "overview": "综述|元分析|荟萃分析|系统评[价述]|教程|\\b(surveys?|reviews?|meta[- ]analys(is|es)|tutorials?)\\b",
+  "code": "github\\.com|gitlab\\.com|开源|代码公开|公开代码|code (is )?available|open[ -]source|public (code|repository)",
+  "dataset": "数据集|基准|\\b(data[ -]?sets?|benchmarks?)\\b"
+}

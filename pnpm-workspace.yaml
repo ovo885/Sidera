@@ -1,0 +1,7 @@
+storeDir: .pnpm-store
+allowBuilds:
+  '@google/genai': false
+  esbuild: true
+  protobufjs: false
+onlyBuiltDependencies:
+  - esbuild

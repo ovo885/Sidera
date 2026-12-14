@@ -1,0 +1,56 @@
+[
+  {
+    "id": "retrieval-a",
+    "title": "摘要语义检索",
+    "englishTitle": "Semantic Retrieval over Abstracts",
+    "abstract": "在摘要上使用向量相似度排序，并记录检索结果进入前五名的比例。",
+    "citationLabel": "论文 A · 结果",
+    "version": "1.0",
+    "pageCount": 2,
+    "citation": {
+      "page": 2,
+      "quote": "Method A found the target in its top five results for 72 of 100 queries on an abstract-only test set.",
+      "rects": [
+        {
+          "x": 0.088235,
+          "y": 0.257576,
+          "width": 0.475279,
+          "height": 0.018939
+        },
+        {
+          "x": 0.088235,
+          "y": 0.284091,
+          "width": 0.437511,
+          "height": 0.018939
+        }
+      ]
+    }
+  },
+  {
+    "id": "retrieval-b",
+    "title": "全文段落混合检索",
+    "englishTitle": "Hybrid Retrieval over Full-Text Passages",
+    "abstract": "对全文段落融合关键词得分和语义得分，并记录目标段落进入前五名的比例。",
+    "citationLabel": "论文 B · 结果",
+    "version": "1.0",
+    "pageCount": 2,
+    "citation": {
+      "page": 2,
+      "quote": "Method B found the target in its top five results for 60 of 80 queries on a full-text passage test set.",
+      "rects": [
+        {
+          "x": 0.088235,
+          "y": 0.257576,
+          "width": 0.475279,
+          "height": 0.018939
+        },
+        {
+          "x": 0.088235,
+          "y": 0.284091,
+          "width": 0.446964,
+          "height": 0.018939
+        }
+      ]
+    }
+  }
+]

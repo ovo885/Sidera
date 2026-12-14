@@ -1,0 +1,57 @@
+.answer-evidence-review {
+  min-width: 0;
+  font-size: 12px;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+  color: inherit;
+}
+
+.answer-evidence-review summary {
+  cursor: pointer;
+}
+
+.answer-evidence-review section {
+  display: grid;
+  gap: 6px;
+  margin-top: 8px;
+  padding: 10px 0;
+  border-top: 1px solid color-mix(in srgb, currentColor 18%, transparent);
+}
+
+.answer-evidence-review blockquote {
+  margin: 0;
+  padding: 6px 10px;
+  max-height: 14em;
+  overflow-y: auto;
+  white-space: pre-wrap;
+  border-left: 2px solid color-mix(in srgb, currentColor 45%, transparent);
+  background: color-mix(in srgb, currentColor 5%, transparent);
+}
+
+.answer-evidence-review summary span,
+.answer-evidence-review__difference {
+  font-weight: 600;
+  color: rgb(var(--color-amber));
+}
+
+.sidera-answer .answer-evidence-review {
+  color: rgba(227, 237, 249, 0.85);
+}
+
+.sidera-answer .answer-evidence-review summary span,
+.sidera-answer .answer-evidence-review__difference {
+  color: #efc68d;
+}
+
+.answer-evidence-review__actions {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.answer-evidence-review__actions button {
+  color: inherit;
+  border: 1px solid color-mix(in srgb, currentColor 24%, transparent);
+  border-radius: 6px;
+  padding: 4px 9px;
+}

@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Sidera 科研工作台的在线教学示例。比较两篇检索论文，点击引用核对页码与原句。">
+  <meta name="theme-color" content="#101d2a">
+  <title>Sidera · 可追溯原文的科研工作台</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./site.css">
+</head>
+<body>
+  <header class="mast">
+    <div class="frame top"><a class="brand" href="#research">Sidera</a>
+      <nav aria-label="主要导航"><a href="#research">示例研究</a><a href="https://github.com/SZYWAH/research-hotspots-desktop/releases" target="_blank" rel="noopener">桌面版 ↗</a></nav>
+    </div>
+  </header>
+  <main class="frame">
+    <section id="research" class="research" aria-labelledby="title">
+      <div class="introduction">
+        <p class="label">武汉大学数智马拉松 · 在线示例</p>
+        <h1 id="title">可追溯原文的科研工作台</h1>
+        <p>同一项判断，两篇论文分别给出了什么依据？点击引用，让原句回到眼前。</p>
+      </div>
+      <div class="workspace">
+        <article class="notes">
+          <p class="label">示例研究</p><h2>两种检索方法，哪一种更好？</h2>
+          <p class="question-detail">两篇教学论文都报告目标进入前五名的次数。选择下方引用，核对结果和实验材料。</p>
+          <div class="choices" aria-label="选择引用">
+            <button disabled data-paper="retrieval-a" class="citation" aria-pressed="false"><span class="letter">A</span><span><strong>摘要语义检索</strong><small>72 / 100 次命中 · 第 2 页</small></span><span class="arrow" aria-hidden="true">↗</span></button>
+            <button disabled data-paper="retrieval-b" class="citation" aria-pressed="false"><span class="letter">B</span><span><strong>全文段落混合检索</strong><small>60 / 80 次命中 · 第 2 页</small></span><span class="arrow" aria-hidden="true">↗</span></button>
+          </div>
+          <div class="conclusion"><h3>比较判断</h3><p>两篇论文使用不同的测试集。要判断方法优劣，还需要同一测试条件下的结果。</p></div>
+          <small class="teach">两篇论文和回答均为预置教学材料。</small>
+        </article>
+        <section class="reader" aria-label="论文原页">
+          <div class="toolbar">
+            <div><div class="paper-title" id="paperTitle">摘要语义检索</div><small id="edition">教学 PDF · 版本 1.0</small></div>
+            <div class="paging"><button id="prev" aria-label="上一页" type="button" disabled>‹</button><span id="pageCount">1 / 2</span><button disabled id="next" aria-label="下一页" type="button">›</button></div>
+          </div>
+          <div id="quote" class="quote" hidden></div>
+          <div id="viewport" tabindex="0" aria-label="原页滚动区"><div class="sheet" id="sheet"><img id="original" src="./assets/retrieval-a-1.webp" width="1224" height="1584" alt="摘要语义检索，第 1 页"><div id="marks" aria-hidden="true"></div></div></div>
+          <div class="readerfoot"><span id="spoken" role="status" aria-live="polite">论文 A · 第 1 页</span><a id="raw" href="./assets/retrieval-a.pdf#page=1" target="_blank" rel="noopener">打开原始 PDF ↗</a></div>
+        </section>
+      </div>
+      <noscript><p>在浏览器中启用 JavaScript 可切换引用。也可直接阅读 <a href="./assets/retrieval-a.pdf">论文 A</a> 和 <a href="./assets/retrieval-b.pdf">论文 B</a>。</p></noscript>
+    </section>
+  </main>
+  <footer class="frame foot"><span>Sidera · 武汉大学数智马拉松参赛作品</span><span>项目基础 <a href="https://github.com/SZYWAH/research-hotspots-desktop" target="_blank" rel="noopener">Research Hotspots Desktop ↗</a></span></footer>
+  <script src="./demo.js?v=2" defer></script>
+</body>
+</html>

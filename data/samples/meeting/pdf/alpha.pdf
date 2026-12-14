@@ -1,0 +1,66 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R /Outlines 11 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Count 3 /Kids [3 0 R 4 0 R 5 0 R] >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 6 0 R >> >> /Contents 7 0 R >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 6 0 R >> >> /Contents 8 0 R >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 6 0 R >> >> /Contents 9 0 R >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+7 0 obj
+<< /Length 126 >>
+stream
+BT /F1 14 Tf 60 750 Td (Meeting paper Alpha) Tj 0 -30 Td (10.9999/sidera.meeting.alpha) Tj 0 -40 Td (Research question) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Length 152 >>
+stream
+BT /F1 14 Tf 60 750 Td (Meeting paper Alpha) Tj 0 -30 Td (Scientific meeting fixture) Tj 0 -40 Td (Alpha evaluates 100 samples using protocol A.) Tj ET
+endstream
+endobj
+9 0 obj
+<< /Length 114 >>
+stream
+BT /F1 14 Tf 60 750 Td (Meeting paper Alpha) Tj 0 -30 Td (Scientific meeting fixture) Tj 0 -40 Td (Results) Tj ET
+endstream
+endobj
+10 0 obj
+<< /Title (Meeting paper Alpha) /Author (Sidera Fixture) /DOI (10.9999/sidera.meeting.alpha) >>
+endobj
+11 0 obj
+<< /Type /Outlines /First 12 0 R /Last 12 0 R /Count 1 >>
+endobj
+12 0 obj
+<< /Title (Method) /Parent 11 0 R /Dest [4 0 R /Fit] >>
+endobj
+xref
+0 13
+0000000000 65535 f 
+0000000009 00000 n 
+0000000075 00000 n 
+0000000144 00000 n 
+0000000270 00000 n 
+0000000396 00000 n 
+0000000522 00000 n 
+0000000592 00000 n 
+0000000768 00000 n 
+0000000970 00000 n 
+0000001134 00000 n 
+0000001246 00000 n 
+0000001320 00000 n 
+trailer
+<< /Size 13 /Root 1 0 R /Info 10 0 R >>
+startxref
+1392
+%%EOF
